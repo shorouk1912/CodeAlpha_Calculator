@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="calculator">
+        <!-- theme-toggle-btn-->
+        <div class="theme-switcher">
+            <button id="theme-toggle-btn"></button>
+        </div>
+        
+        <!-- calculator-display  -->
+        <div class="calculator-display">
+            <input type="text" id="previous-operation" disabled>
+            <input type="text" id="current-operation" disabled placeholder="0">
+        </div>
+        <!-- calculator-keys  -->
+        <div class="calculator-keys">
+            <!-- first row -->
+            <button class="clear-all function" id="clear-all-btn">AC</button>
+            <button class="clear-entry function" id="clear-entry-btn">C</button>
+            <button class="operator function" value="%">%</button>
+            <button class="operator function" value="/">&divide;</button>
+
+            <!-- 2 -->
+            <button value="7">7</button>
+            <button value="8">8</button>
+            <button value="9">9</button>
+            <button class="operator function" value="*">&times;</button>
+
+            <!-- 3  -->
+            <button value="4">4</button>
+            <button value="5">5</button>
+            <button value="6">6</button>
+            <button class="operator function" value="-">-</button>
+
+            <!--  4 -->
+            <button value="1">1</button>
+            <button value="2">2</button>
+            <button value="3">3</button>
+            <button class="operator function" value="+">+</button>
+
+            <!-- 5  -->
+            <button class="zero" value="0">0</button>
+            <button class="decimal" value=".">.</button>
+            <button class="equal-sign" id="equal-btn">=</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
